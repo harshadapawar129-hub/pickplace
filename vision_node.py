@@ -1,5 +1,4 @@
 import rclpy
-from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
 from geometry_msgs.msg import TransformStamped
 from tf2_ros import StaticTransformBroadcaster
@@ -48,8 +47,11 @@ def main():
     rclpy.init()
     try:
         rclpy.spin(VisionNode())
-    except (KeyboardInterrupt, ExternalShutdownException):
+    except KeyboardInterrupt:
         pass
+    except Exception:
+        if rclpy.ok():  # errors during shutdown are expected
+            raise
 
 
 if __name__ == '__main__':

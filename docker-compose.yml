@@ -2,3 +2,5 @@ services:
   app:
     build: .
     init: true
+    environment:
+      - SCENARIO=${SCENARIO:-ok}

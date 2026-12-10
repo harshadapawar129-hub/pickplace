@@ -1,7 +1,6 @@
 import json, queue, time
 import paho.mqtt.client as mqtt
 import rclpy
-from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
 from gripper import Gripper
 
@@ -59,8 +58,11 @@ def main():
     node = GripperNode()
     try:
         rclpy.spin(node)
-    except (KeyboardInterrupt, ExternalShutdownException):
+    except KeyboardInterrupt:
         pass
+    except Exception:
+        if rclpy.ok():  # errors during shutdown are expected
+            raise
     finally:
         node.mq.disconnect()
         node.mq.loop_stop()
