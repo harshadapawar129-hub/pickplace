@@ -1,12 +1,15 @@
-1e973b5 | Your Name | you@example.com | 2026-12-10 13:02:10 +0530 | Update git history
-9969199 | Your Name | you@example.com | 2026-12-10 13:02:07 +0530 | Update README with design and test results
-e3b17f7 | Your Name | you@example.com | 2026-12-10 12:49:43 +0530 | Add git push history
-3215c3a | Your Name | you@example.com | 2026-12-10 12:49:40 +0530 | Add pick-and-place coordinator, retries and README
-b9b2776 | Your Name | you@example.com | 2026-12-10 12:41:43 +0530 | Add UR5e with mock hardware
-6226d60 | Your Name | you@example.com | 2026-12-10 12:27:56 +0530 | Add simulated vision node with camera TF
-d05f22e | Your Name | you@example.com | 2026-12-10 12:15:38 +0530 | Add IODD parser and MQTT gripper node
+== Commits ==
+d05f22e 2026-12-10 12:15:38 +0530 Your Name: Add IODD parser and MQTT gripper node
+6226d60 2026-12-10 12:27:56 +0530 Your Name: Add simulated vision node with camera TF
+b9b2776 2026-12-10 12:41:43 +0530 Your Name: Add UR5e with mock hardware
+3215c3a 2026-12-10 12:49:40 +0530 Your Name: Add pick-and-place coordinator, retries and README
+e3b17f7 2026-12-10 12:49:43 +0530 Your Name: Add git push history
+9969199 2026-12-10 13:02:07 +0530 Your Name: Update README with design and test results
+1e973b5 2026-12-10 13:02:10 +0530 Your Name: Update git history
+835b0d1 2026-12-13 12:24:41 +0530 Your Real Name: Add clone and build commands, line endings
 
-===== PUSH HISTORY =====
+== Pushes ==
+835b0d1 refs/remotes/origin/main@{2026-12-13 12:24:43 +0530}: update by push
 1e973b5 refs/remotes/origin/main@{2026-12-10 13:02:12 +0530}: update by push
 9969199 refs/remotes/origin/main@{2026-12-10 13:02:10 +0530}: update by push
 e3b17f7 refs/remotes/origin/main@{2026-12-10 12:49:45 +0530}: update by push
