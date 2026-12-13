@@ -6,7 +6,14 @@ controlled over MQTT.
 
 ## Build and run (needs Docker with Compose)
 
+    git clone https://github.com/harshadapawar129-hub/pickplace.git
+    cd pickplace
     docker compose up --build
+
+The last command builds and runs everything. To do the two separately:
+
+    docker compose build   # build only
+    docker compose up      # run
 
 The demo runs one cycle, then stops all processes. Ctrl+C stops it early.
 
